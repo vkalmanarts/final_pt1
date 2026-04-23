@@ -1,0 +1,204 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: xx-large;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+  background: #222;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+  position: relative;
+}
+
+/* =========================
+   HAMBURGER BUTTON
+========================= */
+
+.menu-toggle {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  color: white;
+
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+
+  cursor: pointer;
+}
+
+/* =========================
+   NAVIGATION (MOBILE)
+   Hidden by default
+========================= */
+
+.nav {
+  display: none;
+}
+
+/* Show nav when JS adds "open" class */
+.nav.open {
+  display: block;
+}
+
+/* Stack links vertically */
+.nav ul {
+  list-style: none;
+}
+
+.nav li {
+  margin: 0.5rem 0;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* =========================
+   GRID (MOBILE FIRST)
+========================= */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 500px;
+  gap: 20px;
+  padding: 15px;
+}
+
+/* =========================
+   BOXES
+========================= */
+
+.box1 {
+  background: grey;
+  width: 120px;
+  height: 120px;
+  padding: 5px;
+  margin: 1px;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.box2 {
+  background: white;
+  width: 120px;
+  height: 120px;
+  padding: 5px;
+  margin: 1px;
+  border-radius: 3px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   IMAGE
+========================= */
+img {
+  padding: 15px;
+  margin: 9px;
+}
+
+/* =========================
+   BORDER
+========================= */
+.border {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #222;
+  margin-top: 2rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+  margin-top: 2rem;
+}
+
+/* =========================
+   TABLET AND UP
+========================= */
+
+@media (min-width: 600px) {
+
+  /* Hide hamburger */
+  .menu-toggle {
+    display: none;
+  }
+
+  /* Always show nav */
+  .nav {
+    display: block;
+  }
+
+  /* Horizontal menu */
+  .nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  .nav li {
+    margin: 0;
+  }
+
+  /* 2-column grid */
+  .grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* =========================
+   LAPTOP
+========================= */
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* =========================
+   LARGE SCREENS
+========================= */
+
+@media (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

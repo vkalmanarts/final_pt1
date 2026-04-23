@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ======================
+       HEADER + NAVIGATION
+  ======================= -->
+  <header>
+    <a href=index.html><h1>Game name/logo</h1></a>
+    <h1>Cooking</h1>
+
+    <!-- Hamburger button (visible on mobile) -->
+    <button class="menu-toggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
+    <!-- Navigation menu -->
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="puzzles.html">Puzzles</a></li>
+        <li><a href="skill.html">Skill</a></li>
+        <li><a href="beauty.html">Beauty</a></li>
+        <li><a href="funny.html">Funny</a></li>
+        <li><a href="cooking.html">Cooking</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+
+  <!-- ======================
+       MAIN GRID CONTENT
+  ======================= -->
+  <main class="grid">
+
+    <section class="box"><h2>Box 1</h2><p>Content</p></section>
+    <section class="box"><h2>Box 2</h2><p>Content</p></section>
+    <section class="box"><h2>Box 3</h2><p>Content</p></section>
+    <section class="box"><h2>Box 4</h2><p>Content</p></section>
+    <section class="box"><h2>Box 5</h2><p>Content</p></section>
+    <section class="box"><h2>Box 6</h2><p>Content</p></section>
+    <section class="box"><h2>Box 7</h2><p>Content</p></section>
+    <section class="box"><h2>Box 8</h2><p>Content</p></section>
+    <section class="box"><h2>Box 9</h2><p>Content</p></section>
+    <section class="box"><h2>Box 10</h2><p>Content</p></section>
+    <section class="box"><h2>Box 11</h2><p>Content</p></section>
+    <section class="box"><h2>Box 12</h2><p>Content</p></section>
+
+  </main>
+
+
+  <!-- ======================
+       FOOTER
+  ======================= -->
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+
+
+  <!-- ======================
+       SIMPLE JAVASCRIPT
+       Toggles nav visibility
+  ======================= -->
+  <script>
+    const button = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".nav");
+
+    button.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+  </script>
+
+</body>
+</html>
